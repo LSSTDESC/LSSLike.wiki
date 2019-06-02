@@ -10,4 +10,4 @@ Steps to run MCMCs:
 
 * Install CosmoHammer: `pip install cosmohammer`
 * If you want to use MPI, also install `mpi4py`: `pip install mpi4py`
-* Then from the command line run `python hsc/run_CosmoHammer.py --path2config path/to/your/favorite/config.yaml`
+* Then from the command line inside the `LSSLike` directory, run `python hsc/run_CosmoHammer.py --path2config path/to/your/favorite/config.yaml`
