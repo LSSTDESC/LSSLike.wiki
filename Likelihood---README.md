@@ -4,7 +4,7 @@ The MCMC sampling is done using [CosmoHammer](http://cosmo-docs.phys.ethz.ch/cos
 * `hsc_core_module.py`: computes theoretical power spectra for all tracers
 * `hsc_like_module.py`: takes theory spectra computed in `hsc_core_module.py` and computes likelihood
 
-The run parameters can be passed and specified with `yaml` files. An example can be found in the `configs` directory.
+The run parameters can be passed and specified with `yaml` files. An example can be found in the `hsc/config` directory.
 
 Steps to run MCMCs:
 
